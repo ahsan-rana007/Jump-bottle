@@ -1,0 +1,203 @@
+fileFormatVersion: 2
+guid: aab5b6099941f44418b046491b293140
+timeCreated: 1466858497
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: deadimg_0
+    21300002: deadimg_1
+    21300004: deadimg_2
+    21300006: deadimg_3
+    21300008: deadimg_4
+    21300010: deadimg_5
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: deadimg_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 80, y: -138}
+        - {x: 102, y: -98}
+        - {x: 101, y: -21}
+        - {x: 109, y: 30}
+        - {x: 109, y: 62}
+        - {x: 99, y: 90}
+        - {x: 66, y: 124}
+        - {x: 32, y: 137}
+        - {x: -32, y: 137}
+        - {x: -41, y: 136}
+        - {x: -77, y: 113}
+        - {x: -93, y: 94}
+        - {x: -108, y: 70}
+        - {x: -109, y: 57}
+        - {x: -109, y: 19}
+        - {x: -99, y: -40}
+        - {x: -96, y: -103}
+        - {x: -74, y: -134}
+        - {x: -56, y: -138}
+        - {x: -14, y: -138}
+        - {x: 8, y: -120}
+        - {x: 21, y: -138}
+    - name: deadimg_1
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 108, y: 51}
+        - {x: 107, y: 61}
+        - {x: 76, y: 103}
+        - {x: 53, y: 114}
+        - {x: -8, y: 114}
+        - {x: -35, y: 107}
+        - {x: -64, y: 74}
+        - {x: -102, y: -27}
+        - {x: -102, y: -70}
+        - {x: -71, y: -99}
+        - {x: -17, y: -123}
+        - {x: 14, y: -123}
+        - {x: 28, y: -120}
+        - {x: 48, y: -89}
+        - {x: 99, y: -15}
+        - {x: 108, y: 3}
+    - name: deadimg_2
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: 70}
+        - {x: -77, y: 24}
+        - {x: -88, y: 4}
+        - {x: -88, y: -39}
+        - {x: -76, y: -74}
+        - {x: -50, y: -96}
+        - {x: -6, y: -96}
+        - {x: 67, y: -75}
+        - {x: 104, y: -40}
+        - {x: 104, y: 64}
+        - {x: 77, y: 70}
+    - name: deadimg_3
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: 65}
+        - {x: -35, y: 60}
+        - {x: -53, y: 15}
+        - {x: -53, y: -24}
+        - {x: -23, y: -65}
+        - {x: 59, y: -65}
+        - {x: 79, y: -60}
+        - {x: 79, y: 35}
+        - {x: 54, y: 65}
+    - name: deadimg_4
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 42}
+        - {x: -28, y: 32}
+        - {x: -28, y: -35}
+        - {x: -16, y: -42}
+        - {x: 24, y: -42}
+        - {x: 43, y: -36}
+        - {x: 43, y: 30}
+        - {x: 41, y: 42}
+    - name: deadimg_5
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 0
+        width: 228
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -25, y: 22}
+        - {x: -27, y: 20}
+        - {x: -27, y: -9}
+        - {x: -22, y: -22}
+        - {x: 10, y: -22}
+        - {x: 25, y: -16}
+        - {x: 25, y: 19}
+        - {x: 13, y: 22}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
